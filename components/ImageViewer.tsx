@@ -3,12 +3,18 @@ import { StyleSheet } from "react-native";
 
 type ImageViewerProps = {
     imgSource: string;
+    selectedImage?: string;
 };
 
-export default function ImageViewer({ imgSource }: ImageViewerProps) {
+export default function ImageViewer({
+    imgSource,
+    selectedImage,
+}: ImageViewerProps) {
+    const source = selectedImage ? { uri: selectedImage } : imgSource;
+
     return (
         <Image
-            source={imgSource}
+            source={source}
             style={styles.image}
         />
     );
