@@ -2,19 +2,37 @@
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
+## Sobre el proyecto
+
+**StickerSmash** es una aplicación interactiva que permite a los usuarios:
+
+- Seleccionar y visualizar imágenes
+- Agregar stickers de emojis personalizados sobre las imágenes
+- Manipular y posicionar los stickers en la pantalla
+- Guardar y compartir sus creaciones
+
+Este proyecto fue creado con el propósito de explorar y demostrar las capacidades y novedades de Expo, incluyendo:
+
+- File-based routing con Expo Router
+- Componentes nativos y gestos táctiles
+- Integración con recursos multimedia
+- Desarrollo multiplataforma (iOS, Android y Web)
+
+Es un excelente punto de partida para aprender sobre el desarrollo móvil moderno con React Native y Expo.
+
 ## Get started
 
 1. Install dependencies
 
-   ```bash
-   npm install
-   ```
+    ```bash
+    npm install
+    ```
 
 2. Start the app
 
-   ```bash
-   npx expo start
-   ```
+    ```bash
+    npx expo start
+    ```
 
 In the output, you'll find options to open the app in a
 
